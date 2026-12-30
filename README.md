@@ -27,3 +27,7 @@ All hands-on security testing must remain within the scope of systems, applicati
 ## Author
 
 [Uzair Ali](https://github.com/UzairAliSheikh786) · [LinkedIn](https://www.linkedin.com/in/uzair-ali-293040375/)
+
+## Search Keywords
+
+cybersecurity, security-internship, penetration-testing-labs, ethical-hacking, security-assessment, risk-management, governance-risk-compliance, security-documentation, authorized-testing
