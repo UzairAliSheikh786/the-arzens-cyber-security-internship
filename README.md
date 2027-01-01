@@ -4,7 +4,17 @@ A collection of learning artifacts and practical exercises completed during **Th
 
 This repository is a portfolio of coursework and lab work—not a claim of professional penetration-testing experience or independent security certification.
 
-## Areas represented
+## About Me
+
+I am a Software Engineering undergraduate with a strong interest in Cybersecurity, Secure Software Development, and Offensive Security. I focus on building practical technical skills through hands-on security labs, programming projects, and structured cybersecurity learning.
+
+My technical interests include ethical hacking, network security, Linux environments, vulnerability assessment, and threat modeling. Alongside cybersecurity, I explore software development to understand how applications are designed, built, and secured.
+
+I believe in a practical, research-driven approach to problem-solving, with an emphasis on understanding vulnerabilities, evaluating security risks, and developing responsible security practices.
+
+My goal is to grow into a skilled cybersecurity professional, specializing in Red Teaming and security assessment, while contributing to the development of more secure software systems.
+
+## Areas Represented
 
 - Authorized penetration-testing and security-lab exercises.
 - Security methodology and assessment documentation.
@@ -13,11 +23,11 @@ This repository is a portfolio of coursework and lab work—not a claim of profe
 
 The exact scope and maturity of each item may differ. Refer to the individual folders and files for the exercise objective, tools, assumptions, and evidence.
 
-## Responsible-use statement
+## Responsible Use
 
 All hands-on security testing must remain within the scope of systems, applications, and environments for which explicit permission has been granted. Do not use these materials against third-party systems without authorization.
 
-## Reviewing the work
+## Reviewing the Work
 
 1. Browse the repository folders.
 2. Read the instructions and scope notes for each exercise before running anything.
