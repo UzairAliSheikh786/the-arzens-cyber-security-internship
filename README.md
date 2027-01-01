@@ -30,4 +30,4 @@ All hands-on security testing must remain within the scope of systems, applicati
 
 ## Search Keywords
 
-cybersecurity, security-internship, penetration-testing-labs, ethical-hacking, security-assessment, risk-management, governance-risk-compliance, security-documentation, authorized-testing
+cybersecurity, cybersecurity-internship, security-internship, ethical-hacking, penetration-testing, penetration-testing-labs, authorized-security-testing, security-assessment, vulnerability-assessment, security-methodology, information-security, governance-risk-compliance, risk-management, security-documentation, security-research, cyber-security-learning, hands-on-cybersecurity, security-labs, internship-portfolio, security-portfolio, threat-analysis, security-controls, assessment-reporting, responsible-disclosure, lab-exercises, cybersecurity-coursework, practical-learning, infosec, security-awareness, software-engineering
